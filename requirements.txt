@@ -3,4 +3,5 @@ pandas
 numpy
 xgboost
 joblib
+plotly
 scikit-learn==1.6.1
